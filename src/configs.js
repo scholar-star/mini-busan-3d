@@ -135,8 +135,8 @@ const configs = {
     // Fade duration when an object is added or removed
     fadeDuration: 1000,
 
-    // Origin of coordinates (around Tokyo station)
-    defaultCenter: [139.7670, 35.6814],
+    // Origin of coordinates (around Seomyeon station)
+    defaultCenter: [129.059113, 35.157706],
 
     // Default zoom level
     defaultZoom: 14,
