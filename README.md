@@ -1,3 +1,5 @@
+## 본 레포지토리는 아래 지도를 원본으로 하여 구축하였습니다.
+
 # Mini Tokyo 3D
 
 A real-time 3D digital map of Tokyo's public transport system.
