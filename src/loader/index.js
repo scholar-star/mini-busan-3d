@@ -19,7 +19,7 @@ async function main() {
     ]);
 
     features(railwayLookup, stationLookup);
-    trainTimetables();
+    trainTimetables(railwayLookup);
     railDirections();
     trainTypes();
     trainVehicles();

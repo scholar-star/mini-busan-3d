@@ -1,4 +1,5 @@
-FROM node:24-alpine AS build # 별칭 지정
+# 별칭 지정
+FROM node:24-alpine AS build 
 WORKDIR /app
 COPY package*.json ./
 RUN npm install

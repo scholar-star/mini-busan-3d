@@ -1,0 +1,799 @@
+[{
+	"id": "Busan.Line1.Goejeong",
+	"railway": "Busan.Line1",
+	"coord": [128.9925, 35.1],
+	"title": {
+		"ko": "괴정"
+	}
+}, {
+	"id": "Busan.Line1.BusanNatlUnivEdu",
+	"railway": "Busan.Line1",
+	"coord": [129.08, 35.19583],
+	"title": {
+		"ko": "교대"
+	}
+}, {
+	"id": "Busan.Line1.Guseo",
+	"railway": "Busan.Line1",
+	"coord": [129.091327, 35.247407],
+	"title": {
+		"ko": "구서"
+	}
+}, {
+	"id": "Busan.Line1.Namsan",
+	"railway": "Busan.Line1",
+	"coord": [129.0925, 35.26528],
+	"title": {
+		"ko": "남산(부산외국대학교)"
+	}
+}, {
+	"id": "Busan.Line1.Nampo",
+	"railway": "Busan.Line1",
+	"coord": [129.03472, 35.09778],
+	"title": {
+		"ko": "남포"
+	}
+}, {
+	"id": "Busan.Line1.Natgae",
+	"railway": "Busan.Line1",
+	"coord": [128.979702, 35.065179],
+	"title": {
+		"ko": "낫개"
+	}
+}, {
+	"id": "Busan.Line1.Nopo",
+	"railway": "Busan.Line1",
+	"coord": [129.095, 35.28361],
+	"title": {
+		"ko": "노포(종합버스터미널)"
+	}
+}, {
+	"id": "Busan.Line1.DadaepoHarbor",
+	"railway": "Busan.Line1",
+	"coord": [128.971151, 35.057288],
+	"title": {
+		"ko": "다대포항"
+	}
+}, {
+	"id": "Busan.Line1.DadaepoBeach",
+	"railway": "Busan.Line1",
+	"coord": [128.965919, 35.048229],
+	"title": {
+		"ko": "다대포해수욕장"
+	}
+}, {
+	"id": "Busan.Line1.Dangni",
+	"railway": "Busan.Line1",
+	"coord": [128.97417, 35.10333],
+	"title": {
+		"ko": "당리(사하구청)"
+	}
+}, {
+	"id": "Busan.Line1.Daeti",
+	"railway": "Busan.Line1",
+	"coord": [128.99972, 35.10306],
+	"title": {
+		"ko": "대티(동주대학)"
+	}
+}, {
+	"id": "Busan.Line1.Dongdaesin",
+	"railway": "Busan.Line1",
+	"coord": [129.01757, 35.11056],
+	"title": {
+		"ko": "동대신"
+	}
+}, {
+	"id": "Busan.Line1.Dongnae",
+	"railway": "Busan.Line1",
+	"coord": [129.078461, 35.20556],
+	"title": {
+		"ko": "동래"
+	}
+}, {
+	"id": "Busan.Line1.Dongmae",
+	"railway": "Busan.Line1",
+	"coord": [128.974029, 35.089819],
+	"title": {
+		"ko": "동매"
+	}
+}, {
+	"id": "Busan.Line1.Dusil",
+	"railway": "Busan.Line1",
+	"coord": [129.09139, 35.25694],
+	"title": {
+		"ko": "두실"
+	}
+}, {
+	"id": "Busan.Line1.Myeongnyun",
+	"railway": "Busan.Line1",
+	"coord": [129.07944, 35.21222],
+	"title": {
+		"ko": "명륜"
+	}
+}, {
+	"id": "Busan.Line1.Beomnaegol",
+	"railway": "Busan.Line1",
+	"coord": [129.05917, 35.14722],
+	"title": {
+		"ko": "범내골"
+	}
+}, {
+	"id": "Busan.Line1.Beomeosa",
+	"railway": "Busan.Line1",
+	"coord": [129.09268, 35.27333],
+	"title": {
+		"ko": "범어사"
+	}
+}, {
+	"id": "Busan.Line1.Beomil",
+	"railway": "Busan.Line1",
+	"coord": [129.05944, 35.14139],
+	"title": {
+		"ko": "범일"
+	}
+}, {
+	"id": "Busan.Line1.BusanStation",
+	"railway": "Busan.Line1",
+	"coord": [129.03972, 35.11528],
+	"title": {
+		"ko": "부산"
+	}
+}, {
+	"id": "Busan.Line1.PusanNatlUniv",
+	"railway": "Busan.Line1",
+	"coord": [129.08944, 35.23],
+	"title": {
+		"ko": "부산대"
+	}
+}, {
+	"id": "Busan.Line1.Busanjin",
+	"railway": "Busan.Line1",
+	"coord": [129.04778, 35.12778],
+	"title": {
+		"ko": "부산진"
+	}
+}, {
+	"id": "Busan.Line1.Bujeon",
+	"railway": "Busan.Line1",
+	"coord": [129.06278, 35.1625],
+	"title": {
+		"ko": "부전(부산시민공원.송상현광장)"
+	}
+}, {
+	"id": "Busan.Line1.Saha",
+	"railway": "Busan.Line1",
+	"coord": [128.98333, 35.09972],
+	"title": {
+		"ko": "사하"
+	}
+}, {
+	"id": "Busan.Line1.Seodaesin",
+	"railway": "Busan.Line1",
+	"coord": [129.01194, 35.11083],
+	"title": {
+		"ko": "서대신"
+	}
+}, {
+	"id": "Busan.Line1.Seomyeon",
+	"railway": "Busan.Line1",
+	"coord": [129.05917, 35.15778],
+	"title": {
+		"ko": "서면"
+	}
+}, {
+	"id": "Busan.Line1.CityHall",
+	"railway": "Busan.Line1",
+	"coord": [129.07667, 35.17972],
+	"title": {
+		"ko": "시청(연제)"
+	}
+}, {
+	"id": "Busan.Line1.Sinjangnim",
+	"railway": "Busan.Line1",
+	"coord": [128.976538, 35.074222],
+	"title": {
+		"ko": "신장림"
+	}
+}, {
+	"id": "Busan.Line1.Sinpyeong",
+	"railway": "Busan.Line1",
+	"coord": [128.96056, 35.09556],
+	"title": {
+		"ko": "신평"
+	}
+}, {
+	"id": "Busan.Line1.Yangjeong",
+	"railway": "Busan.Line1",
+	"coord": [129.07119, 35.17304],
+	"title": {
+		"ko": "양정"
+	}
+}, {
+	"id": "Busan.Line1.Yeonsan",
+	"railway": "Busan.Line1",
+	"coord": [129.08167, 35.18611],
+	"title": {
+		"ko": "연산"
+	}
+}, {
+	"id": "Busan.Line1.Oncheonjang",
+	"railway": "Busan.Line1",
+	"coord": [129.08667, 35.22056],
+	"title": {
+		"ko": "온천장"
+	}
+}, {
+	"id": "Busan.Line1.Jagalchi",
+	"railway": "Busan.Line1",
+	"coord": [129.02694, 35.0975],
+	"title": {
+		"ko": "자갈치"
+	}
+}, {
+	"id": "Busan.Line1.Jangnim",
+	"railway": "Busan.Line1",
+	"coord": [128.9773083, 35.081555],
+	"title": {
+		"ko": "장림"
+	}
+}, {
+	"id": "Busan.Line1.Jangjeon",
+	"railway": "Busan.Line1",
+	"coord": [129.08806, 35.23806],
+	"title": {
+		"ko": "장전(부산가톨릭대학교)"
+	}
+}, {
+	"id": "Busan.Line1.Jwacheon",
+	"railway": "Busan.Line1",
+	"coord": [129.05417, 35.13417],
+	"title": {
+		"ko": "좌천"
+	}
+}, {
+	"id": "Busan.Line1.Jungang",
+	"railway": "Busan.Line1",
+	"coord": [129.03639, 35.10389],
+	"title": {
+		"ko": "중앙"
+	}
+}, {
+	"id": "Busan.Line1.Choryang",
+	"railway": "Busan.Line1",
+	"coord": [129.04296, 35.12111],
+	"title": {
+		"ko": "초량"
+	}
+}, {
+	"id": "Busan.Line1.Toseong",
+	"railway": "Busan.Line1",
+	"coord": [129.01972, 35.10083],
+	"title": {
+		"ko": "토성"
+	}
+}, {
+	"id": "Busan.Line1.Hadan",
+	"railway": "Busan.Line1",
+	"coord": [128.96667, 35.10611],
+	"title": {
+		"ko": "하단(부산본병원)"
+	}
+}, {
+	"id": "Busan.Line2.Gaya",
+	"railway": "Busan.Line2",
+	"coord": [129.04283, 35.15589],
+	"title": {
+		"ko": "가야"
+	}
+}, {
+	"id": "Busan.Line2.Gamjeon",
+	"railway": "Busan.Line2",
+	"coord": [128.99114, 35.15553],
+	"title": {
+		"ko": "감전(사상구청)"
+	}
+}, {
+	"id": "Busan.Line2.Gaegeum",
+	"railway": "Busan.Line2",
+	"coord": [129.02056, 35.15325],
+	"title": {
+		"ko": "개금"
+	}
+}, {
+	"id": "Busan.Line2.KyungsungUnivPukyongNatlUniv",
+	"railway": "Busan.Line2",
+	"coord": [129.10055, 35.13757],
+	"title": {
+		"ko": "경성대.부경대(동명대학교)"
+	}
+}, {
+	"id": "Busan.Line2.Gwangan",
+	"railway": "Busan.Line2",
+	"coord": [129.113197, 35.15792],
+	"title": {
+		"ko": "광안"
+	}
+}, {
+	"id": "Busan.Line2.Gunam",
+	"railway": "Busan.Line2",
+	"coord": [128.99492, 35.19681],
+	"title": {
+		"ko": "구남"
+	}
+}, {
+	"id": "Busan.Line2.Gumyeong",
+	"railway": "Busan.Line2",
+	"coord": [128.99931, 35.20253],
+	"title": {
+		"ko": "구명"
+	}
+}, {
+	"id": "Busan.Line2.BIFCBusanBank",
+	"railway": "Busan.Line2",
+	"coord": [129.06672, 35.14583],
+	"title": {
+		"ko": "국제금융센터.부산은행"
+	}
+}, {
+	"id": "Busan.Line2.Geumgok",
+	"railway": "Busan.Line2",
+	"coord": [129.01686, 35.26733],
+	"title": {
+		"ko": "금곡"
+	}
+}, {
+	"id": "Busan.Line2.Geumnyeonsan",
+	"railway": "Busan.Line2",
+	"coord": [129.111008, 35.14989],
+	"title": {
+		"ko": "금련산"
+	}
+}, {
+	"id": "Busan.Line2.Namyangsan",
+	"railway": "Busan.Line2",
+	"coord": [129.01942, 35.32533],
+	"title": {
+		"ko": "남양산(범어)"
+	}
+}, {
+	"id": "Busan.Line2.Namcheon",
+	"railway": "Busan.Line2",
+	"coord": [129.10797, 35.14217],
+	"title": {
+		"ko": "남천(KBS.수영구청)"
+	}
+}, {
+	"id": "Busan.Line2.Naengjeong",
+	"railway": "Busan.Line2",
+	"coord": [129.01228, 35.15125],
+	"title": {
+		"ko": "냉정"
+	}
+}, {
+	"id": "Busan.Line2.Daeyeon",
+	"railway": "Busan.Line2",
+	"coord": [129.09218, 35.13512],
+	"title": {
+		"ko": "대연(고려병원)"
+	}
+}, {
+	"id": "Busan.Line2.Deokcheon",
+	"railway": "Busan.Line2",
+	"coord": [129.00533, 35.21011],
+	"title": {
+		"ko": "덕천(부산과기대)"
+	}
+}, {
+	"id": "Busan.Line2.Deokpo",
+	"railway": "Busan.Line2",
+	"coord": [128.98394, 35.17378],
+	"title": {
+		"ko": "덕포"
+	}
+}, {
+	"id": "Busan.Line2.Dongbaek",
+	"railway": "Busan.Line2",
+	"coord": [129.147887, 35.16147],
+	"title": {
+		"ko": "동백"
+	}
+}, {
+	"id": "Busan.Line2.Dongwon",
+	"railway": "Busan.Line2",
+	"coord": [129.01242, 35.25864],
+	"title": {
+		"ko": "동원"
+	}
+}, {
+	"id": "Busan.Line2.DongeuiUniv",
+	"railway": "Busan.Line2",
+	"coord": [129.0325, 35.15411],
+	"title": {
+		"ko": "동의대"
+	}
+}, {
+	"id": "Busan.Line2.Modeok",
+	"railway": "Busan.Line2",
+	"coord": [128.98561, 35.18036],
+	"title": {
+		"ko": "모덕"
+	}
+}, {
+	"id": "Busan.Line2.Mora",
+	"railway": "Busan.Line2",
+	"coord": [128.98864, 35.18967],
+	"title": {
+		"ko": "모라"
+	}
+}, {
+	"id": "Busan.Line2.Motgol",
+	"railway": "Busan.Line2",
+	"coord": [129.08442, 35.13472],
+	"title": {
+		"ko": "못골(남구청)"
+	}
+}, {
+	"id": "Busan.Line2.Munhyeon",
+	"railway": "Busan.Line2",
+	"coord": [129.06736, 35.13911],
+	"title": {
+		"ko": "문현"
+	}
+}, {
+	"id": "Busan.Line2.Millak",
+	"railway": "Busan.Line2",
+	"coord": [129.121878, 35.16722],
+	"title": {
+		"ko": "민락"
+	}
+}, {
+	"id": "Busan.Line2.Bexco",
+	"railway": "Busan.Line2",
+	"coord": [129.138431, 35.16911],
+	"title": {
+		"ko": "벡스코(시립미술관)"
+	}
+}, {
+	"id": "Busan.Line2.PusanNatlUnivYangsanCampus",
+	"railway": "Busan.Line2",
+	"coord": [129.01383, 35.31697],
+	"title": {
+		"ko": "부산대양산캠퍼스"
+	}
+}, {
+	"id": "Busan.Line2.Buam",
+	"railway": "Busan.Line2",
+	"coord": [129.05019, 35.15744],
+	"title": {
+		"ko": "부암(온종합병원)"
+	}
+}, {
+	"id": "Busan.Line2.Sasang",
+	"railway": "Busan.Line2",
+	"coord": [128.98467, 35.16218],
+	"title": {
+		"ko": "사상(서부터미널)"
+	}
+}, {
+	"id": "Busan.Line2.Seomyeon",
+	"railway": "Busan.Line2",
+	"coord": [129.058517, 35.15768],
+	"title": {
+		"ko": "서면"
+	}
+}, {
+	"id": "Busan.Line2.CentumCity",
+	"railway": "Busan.Line2",
+	"coord": [129.131764, 35.16892],
+	"title": {
+		"ko": "센텀시티(BEXCO.신세계)"
+	}
+}, {
+	"id": "Busan.Line2.Suyeong",
+	"railway": "Busan.Line2",
+	"coord": [129.114842, 35.16578],
+	"title": {
+		"ko": "수영"
+	}
+}, {
+	"id": "Busan.Line2.Sujeong",
+	"railway": "Busan.Line2",
+	"coord": [129.00922, 35.22336],
+	"title": {
+		"ko": "수정(방송통신대)"
+	}
+}, {
+	"id": "Busan.Line2.Yangsan",
+	"railway": "Busan.Line2",
+	"coord": [129.02643, 35.33851],
+	"title": {
+		"ko": "양산(시청.동원과학기술대학교)"
+	}
+}, {
+	"id": "Busan.Line2.Yulli",
+	"railway": "Busan.Line2",
+	"coord": [129.01292, 35.24672],
+	"title": {
+		"ko": "율리"
+	}
+}, {
+	"id": "Busan.Line2.Jangsan",
+	"railway": "Busan.Line2",
+	"coord": [129.17694, 35.17],
+	"title": {
+		"ko": "장산(해운대백병원)"
+	}
+}, {
+	"id": "Busan.Line2.Jeonpo",
+	"railway": "Busan.Line2",
+	"coord": [129.06533, 35.15311],
+	"title": {
+		"ko": "전포"
+	}
+}, {
+	"id": "Busan.Line2.Jurye",
+	"railway": "Busan.Line2",
+	"coord": [129.00306, 35.1505],
+	"title": {
+		"ko": "주례"
+	}
+}, {
+	"id": "Busan.Line2.JungDong",
+	"railway": "Busan.Line2",
+	"coord": [129.16887, 35.16669],
+	"title": {
+		"ko": "중동"
+	}
+}, {
+	"id": "Busan.Line2.Jeungsan",
+	"railway": "Busan.Line2",
+	"coord": [129.01028, 35.30828],
+	"title": {
+		"ko": "증산"
+	}
+}, {
+	"id": "Busan.Line2.Jigegol",
+	"railway": "Busan.Line2",
+	"coord": [129.07436, 35.13558],
+	"title": {
+		"ko": "지게골"
+	}
+}, {
+	"id": "Busan.Line2.Haeundae",
+	"railway": "Busan.Line2",
+	"coord": [129.158584, 35.163518],
+	"title": {
+		"ko": "해운대"
+	}
+}, {
+	"id": "Busan.Line2.Hopo",
+	"railway": "Busan.Line2",
+	"coord": [129.017525, 35.281],
+	"title": {
+		"ko": "호포"
+	}
+}, {
+	"id": "Busan.Line2.Hwamyeong",
+	"railway": "Busan.Line2",
+	"coord": [129.01387, 35.23585],
+	"title": {
+		"ko": "화명"
+	}
+}, {
+	"id": "Busan.Line3.GangseoGuOffice",
+	"railway": "Busan.Line3",
+	"coord": [128.98175, 35.21125],
+	"title": {
+		"ko": "강서구청"
+	}
+}, {
+	"id": "Busan.Line3.Geoje",
+	"railway": "Busan.Line3",
+	"coord": [129.07394, 35.18858],
+	"title": {
+		"ko": "거제(법원.검찰청)"
+	}
+}, {
+	"id": "Busan.Line3.Gupo",
+	"railway": "Busan.Line3",
+	"coord": [128.99631, 35.20644],
+	"title": {
+		"ko": "구포"
+	}
+}, {
+	"id": "Busan.Line3.Namsanjeong",
+	"railway": "Busan.Line3",
+	"coord": [129.02392, 35.21333],
+	"title": {
+		"ko": "남산정(부산폴리텍대학)"
+	}
+}, {
+	"id": "Busan.Line3.Daejeo",
+	"railway": "Busan.Line3",
+	"coord": [128.96074, 35.21343],
+	"title": {
+		"ko": "대저"
+	}
+}, {
+	"id": "Busan.Line3.Deokcheon",
+	"railway": "Busan.Line3",
+	"coord": [129.005545, 35.210139],
+	"title": {
+		"ko": "덕천(부산과기대)"
+	}
+}, {
+	"id": "Busan.Line3.Mandeok",
+	"railway": "Busan.Line3",
+	"coord": [129.0365, 35.213],
+	"title": {
+		"ko": "만덕"
+	}
+}, {
+	"id": "Busan.Line3.Mangmi",
+	"railway": "Busan.Line3",
+	"coord": [129.10822, 35.17153],
+	"title": {
+		"ko": "망미(병무청)"
+	}
+}, {
+	"id": "Busan.Line3.Mulmangol",
+	"railway": "Busan.Line3",
+	"coord": [129.08575, 35.17681],
+	"title": {
+		"ko": "물만골"
+	}
+}, {
+	"id": "Busan.Line3.Minam",
+	"railway": "Busan.Line3",
+	"coord": [129.06806, 35.2055],
+	"title": {
+		"ko": "미남"
+	}
+}, {
+	"id": "Busan.Line3.Baesan",
+	"railway": "Busan.Line3",
+	"coord": [129.0955, 35.1735],
+	"title": {
+		"ko": "배산"
+	}
+}, {
+	"id": "Busan.Line3.Sajik",
+	"railway": "Busan.Line3",
+	"coord": [129.065, 35.199],
+	"title": {
+		"ko": "사직"
+	}
+}, {
+	"id": "Busan.Line3.Suyeong",
+	"railway": "Busan.Line3",
+	"coord": [129.11458, 35.16775],
+	"title": {
+		"ko": "수영"
+	}
+}, {
+	"id": "Busan.Line3.Sukdeung",
+	"railway": "Busan.Line3",
+	"coord": [129.01275, 35.21197],
+	"title": {
+		"ko": "숙등(부민병원)"
+	}
+}, {
+	"id": "Busan.Line3.Yeonsan",
+	"railway": "Busan.Line3",
+	"coord": [129.08147, 35.18614],
+	"title": {
+		"ko": "연산"
+	}
+}, {
+	"id": "Busan.Line3.SportsComplex",
+	"railway": "Busan.Line3",
+	"coord": [129.0675, 35.19125],
+	"title": {
+		"ko": "종합운동장"
+	}
+}, {
+	"id": "Busan.Line3.SportsPark",
+	"railway": "Busan.Line3",
+	"coord": [128.96894, 35.21261],
+	"title": {
+		"ko": "체육공원"
+	}
+}, {
+	"id": "Busan.Line4.Gochon",
+	"railway": "Busan.Line4",
+	"coord": [129.1605, 35.23603],
+	"title": {
+		"ko": "고촌"
+	}
+}, {
+	"id": "Busan.Line4.Geumsa",
+	"railway": "Busan.Line4",
+	"coord": [129.11517, 35.21583],
+	"title": {
+		"ko": "금사"
+	}
+}, {
+	"id": "Busan.Line4.Nangmin",
+	"railway": "Busan.Line4",
+	"coord": [129.09078, 35.20025],
+	"title": {
+		"ko": "낙민"
+	}
+}, {
+	"id": "Busan.Line4.Dongnae",
+	"railway": "Busan.Line4",
+	"coord": [129.07741, 35.20466],
+	"title": {
+		"ko": "동래"
+	}
+}, {
+	"id": "Busan.Line4.Myeongjang",
+	"railway": "Busan.Line4",
+	"coord": [129.10161, 35.20503],
+	"title": {
+		"ko": "명장"
+	}
+}, {
+	"id": "Busan.Line4.Minam",
+	"railway": "Busan.Line4",
+	"coord": [129.06868, 35.20643],
+	"title": {
+		"ko": "미남"
+	}
+}, {
+	"id": "Busan.Line4.BanyeoAgriculturalMarket",
+	"railway": "Busan.Line4",
+	"coord": [129.12397, 35.21778],
+	"title": {
+		"ko": "반여농산물시장"
+	}
+}, {
+	"id": "Busan.Line4.SeoDong",
+	"railway": "Busan.Line4",
+	"coord": [129.10769, 35.21331],
+	"title": {
+		"ko": "서동"
+	}
+}, {
+	"id": "Busan.Line4.Seokdae",
+	"railway": "Busan.Line4",
+	"coord": [129.13717, 35.21825],
+	"title": {
+		"ko": "석대"
+	}
+}, {
+	"id": "Busan.Line4.Suan",
+	"railway": "Busan.Line4",
+	"coord": [129.08378, 35.20183],
+	"title": {
+		"ko": "수안"
+	}
+}, {
+	"id": "Busan.Line4.Anpyeong",
+	"railway": "Busan.Line4",
+	"coord": [129.17183, 35.23733],
+	"title": {
+		"ko": "안평(고촌주택단지)"
+	}
+}, {
+	"id": "Busan.Line4.YoungsanUniv",
+	"railway": "Busan.Line4",
+	"coord": [129.14617, 35.22578],
+	"title": {
+		"ko": "영산대(아랫반송)"
+	}
+}, {
+	"id": "Busan.Line4.Witbansong",
+	"railway": "Busan.Line4",
+	"coord": [129.15403, 35.2325],
+	"title": {
+		"ko": "윗반송"
+	}
+}, {
+	"id": "Busan.Line4.Chungnyeolsa",
+	"railway": "Busan.Line4",
+	"coord": [129.09764, 35.19986],
+	"title": {
+		"ko": "충렬사(안락)"
+	}
+}]

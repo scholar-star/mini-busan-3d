@@ -112,8 +112,8 @@ function easeInOutQuad(t) {
 export default async function(railwayLookup, stationLookup) {
 
     const [stationGroupData, coordinateData] = await Promise.all([
-        'data/station-groups.json',
-        'data/coordinates.json'
+        'data/busan-station-groups.json',
+        'data/busan-coordinates.json'
     ].map(loadJSON));
 
     const transitStations = [].concat(...stationGroupData.map(

@@ -85,6 +85,11 @@ export async function loadWikipediaThumbnails(lookup, items) {
     const idsByTitle = {};
 
     for (const {id, title} of items) {
+        // Skip items without a Wikipedia page title (e.g. no 'ja' title)
+        if (!title) {
+            continue;
+        }
+
         let titles = titleLists[titleLists.length - 1];
 
         if (titles.length >= 50) {
@@ -102,9 +107,13 @@ export async function loadWikipediaThumbnails(lookup, items) {
     // themselves, deduplicated since multiple items can share one image.
     const idsByFileName = {};
 
-    (await Promise.all(titleLists.map(titles =>
+    (await Promise.all(titleLists.filter(titles => titles.length > 0).map(titles =>
         loadJSON(`${WIKIPEDIA_URL}?${WIKIPEDIA_IMAGE_PARAMS}&titles=${titles.map(encodeURIComponent).join('|')}`)
     ))).forEach(result => {
+        if (!result || !result.query) {
+            return;
+        }
+
         const {pages} = result.query;
 
         for (const id in pages) {
@@ -135,9 +144,13 @@ export async function loadWikipediaThumbnails(lookup, items) {
         names.push(fileName);
     }
 
-    (await Promise.all(fileNameLists.map(fileNames =>
+    (await Promise.all(fileNameLists.filter(fileNames => fileNames.length > 0).map(fileNames =>
         loadJSON(`${WIKIPEDIA_URL}?${WIKIPEDIA_CREDIT_PARAMS}&titles=${fileNames.map(name => encodeURIComponent(`File:${name}`)).join('|')}`)
     ))).forEach(result => {
+        if (!result || !result.query) {
+            return;
+        }
+
         const {pages, normalized} = result.query,
             originalTitleByCanonical = {};
 

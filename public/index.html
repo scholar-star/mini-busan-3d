@@ -36,6 +36,8 @@
 			matchHash = location.hash.match(/[^\d\.\-]*([\d\.\-]*)\/?([\d\.\-]*)\/?([\d\.\-]*)\/?([\d\.\-]*)\/?([\d\.\-]*)/),
 			options = {
 				container: 'map',
+				// Load the locally built data (build/data) instead of minitokyo3d.com/data
+				dataUrl: 'data',
 				plugins: []
 			};
 

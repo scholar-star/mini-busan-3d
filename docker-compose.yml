@@ -1,0 +1,12 @@
+services:
+  fe:
+    image: busan-subway-fe
+    container_name: busan-subway-fe
+    restart: unless-stopped
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:80"
+    env_file:
+      - .env

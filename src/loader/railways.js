@@ -2,7 +2,7 @@ import {loadJSON, saveJSON, buildLookup, loadWikipediaThumbnails} from './helper
 
 export default async function() {
 
-    const data = await loadJSON('data/railways.json'),
+    const data = await loadJSON('data/busan-railways.json'),
         lookup = buildLookup(data);
 
     await loadWikipediaThumbnails(lookup, data.map(({id, title}) => ({

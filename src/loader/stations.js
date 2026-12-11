@@ -3,8 +3,8 @@ import {loadJSON, saveJSON, buildLookup, loadWikipediaThumbnails} from './helper
 export default async function() {
 
     const [stationGroupData, data] = await Promise.all([
-        'data/station-groups.json',
-        'data/stations.json',
+        'data/busan-station-groups.json',
+        'data/busan-stations.json',
     ].map(loadJSON));
 
     const lookup = buildLookup(data);
