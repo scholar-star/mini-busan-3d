@@ -13,12 +13,12 @@ function process(data, calendar, postfix) {
 
 export default async function(railwayLookup) {
 
-    const files = await readdir('data/train-timetables');
+    const files = await readdir('data/busan-timetables');
 
     // Keep only the timetables of railways defined in railways.json; the
     // client can't resolve the others and fails while initializing
     const data = [].concat(...await Promise.all(files.map(file =>
-        loadJSON(`data/train-timetables/${file}`)
+        loadJSON(`data/busan-timetables/${file}`)
     ))).filter(item => railwayLookup[item.r]);
 
     process(data, 'Weekday', 'weekday');
